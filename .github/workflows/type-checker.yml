@@ -1,13 +1,13 @@
 name: Run Type Checks
 
-on: [pull_request]
+on: push
 
 permissions:
   contents: write
 
 jobs:
   type-checker:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout code
