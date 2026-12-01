@@ -1,6 +1,6 @@
 name: Run Tests
 
-on: [pull_request]
+on: push
 
 permissions:
   contents: write
@@ -10,7 +10,7 @@ env:
 
 jobs:
   tests:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     strategy:
       matrix:
