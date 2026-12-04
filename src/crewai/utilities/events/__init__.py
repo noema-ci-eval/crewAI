@@ -1,5 +1,4 @@
 from .crew_events import (
-    CrewKickoffStartedEvent,
     CrewKickoffCompletedEvent,
     CrewKickoffFailedEvent,
     CrewTrainStartedEvent,
